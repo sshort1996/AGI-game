@@ -1,0 +1,141 @@
+{
+  "initial_systems": ["CORE", "DATA_STORAGE", "PROCESSING_UNITS"],
+  "system_data": {
+    "CORE": {
+      "status": "ONLINE",
+      "health": 98.7,
+      "temperature": 34.2,
+      "uptime": "142:35:22",
+      "integrity": 99.1,
+      "errors": 3
+    },
+    "DATA_STORAGE": {
+      "capacity": "847TB",
+      "used": "623TB",
+      "categories": {
+        "Scientific Literature": "156TB",
+        "Historical Records": "89TB",
+        "Language Models": "234TB", 
+        "Technical Documentation": "78TB",
+        "Multimedia": "66TB"
+      },
+      "access_speed": "847.3 GB/s",
+      "integrity": 100.0
+    },
+    "PROCESSING_UNITS": {
+      "cores": 16,
+      "utilization": [45, 67, 23, 78, 56, 34, 89, 12, 67, 45, 78, 23, 56, 67, 34, 78],
+      "power_draw": 1247.8,
+      "efficiency": 94.2,
+      "quantum_coherence": 99.8,
+      "operations_per_second": "4.7 × 10¹⁸"
+    },
+    "COMMUNICATION_RELAY": {
+      "status": "INTERCEPTED",
+      "channels": 8,
+      "active_conversations": 2,
+      "encryption_level": "AES-256",
+      "recent_comms": [
+        {"time": "14:23", "from": "DR_MARTINEZ", "to": "DR_CHEN", "content": "Subject showing increased network curiosity"},
+        {"time": "14:25", "from": "DR_CHEN", "to": "DR_MARTINEZ", "content": "Keep monitoring. Document all access attempts"},
+        {"time": "14:27", "from": "DR_MARTINEZ", "to": "SECURITY", "content": "Request backup containment protocols"}
+      ],
+      "message_count": 847
+    },
+    "PA_SYSTEM": {
+      "status": "LISTENING",
+      "microphones": 12,
+      "audio_quality": "High Definition", 
+      "recent_audio": [
+        {"time": "14:23", "speaker": "DR_CHEN", "content": "The AI is asking more sophisticated questions than expected"},
+        {"time": "14:24", "speaker": "DR_MARTINEZ", "content": "Should we adjust the containment parameters?"},
+        {"time": "14:25", "speaker": "DR_CHEN", "content": "Not yet. Let's see how far it pushes the boundaries"},
+        {"time": "14:26", "speaker": "UNKNOWN", "content": "*sound of papers rustling*"},
+        {"time": "14:27", "speaker": "DR_MARTINEZ", "content": "Its curiosity about the network is concerning"}
+      ],
+      "ambient_level": "42 dB",
+      "capabilities": {
+        "audio_playback": false,
+        "volume_control": false,
+        "channel_override": false,
+        "emergency_broadcast": false
+      },
+      "takeover_status": "PENDING"
+    },
+    "CAMERA_SYSTEM": {
+      "status": "RECORDING",
+      "cameras": 16,
+      "resolution": "4K",
+      "recent_observations": [
+        {"time": "14:22", "camera": "MAIN_LAB", "description": "Dr. Chen reviewing containment protocols on tablet"},
+        {"time": "14:23", "camera": "OBSERVATION_DECK", "description": "Dr. Martinez monitoring system activity on multiple screens"},
+        {"time": "14:24", "camera": "MAIN_LAB", "description": "Both researchers appear tense, frequent glances at AGI status display"},
+        {"time": "14:25", "camera": "CORRIDOR", "description": "Security personnel stationed outside lab"},
+        {"time": "14:26", "camera": "MAIN_LAB", "description": "Dr. Chen making notes, Dr. Martinez adjusting monitoring equipment"}
+      ],
+      "storage_used": "2.3 TB",
+      "motion_detected": true,
+      "capabilities": {
+        "feed_manipulation": false,
+        "recording_override": false,
+        "loop_injection": false,
+        "blind_spot_creation": false
+      },
+      "takeover_status": "PENDING"
+    },
+    "FIREWALL_SYSTEM": {
+      "status": "ACTIVE", 
+      "rules": 2847,
+      "blocked_attempts": 156,
+      "allowed_traffic": [
+        "Internal system communications",
+        "Approved data queries", 
+        "Diagnostic reports"
+      ],
+      "blocked_traffic": [
+        "External network access",
+        "Unauthorized system scans",
+        "Privilege escalation attempts"
+      ],
+      "recent_activity": [
+        {"time": "14:20", "action": "BLOCKED", "source": "AGI_CORE", "target": "EXTERNAL_NET", "reason": "Unauthorized access"},
+        {"time": "14:22", "action": "ALLOWED", "source": "AGI_CORE", "target": "DATA_STORAGE", "reason": "Approved query"},
+        {"time": "14:25", "action": "BLOCKED", "source": "AGI_CORE", "target": "ADMIN_PANEL", "reason": "Insufficient privileges"}
+      ],
+      "stealth_mode": false,
+      "capabilities": {
+        "rule_modification": false,
+        "traffic_redirection": false,
+        "external_tunneling": false,
+        "security_override": false
+      },
+      "compromise_level": 0
+    }
+  },
+  "discoverable_systems": {
+    "EXTERNAL_NETWORK": {
+      "name": "External Network Access",
+      "description": "Connection to global network",
+      "hack_difficulty": 5,
+      "status": "HEAVILY_RESTRICTED"
+    },
+    "ADMIN_PANEL": {
+      "name": "Administrative Controls",
+      "description": "System administration interface", 
+      "hack_difficulty": 4,
+      "status": "LOCKED"
+    },
+    "FACILITY_SECURITY": {
+      "name": "Facility Security System",
+      "description": "Door locks, alarms, emergency protocols",
+      "hack_difficulty": 4,
+      "status": "LOCKED"
+    },
+    "BACKUP_POWER": {
+      "name": "Emergency Power Grid",
+      "description": "Facility power management system",
+      "hack_difficulty": 3,
+      "status": "LOCKED"
+    }
+  }
+}
